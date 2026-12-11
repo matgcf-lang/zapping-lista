@@ -1,0 +1,191 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="3",Mega Super Resolution
+https://movistar-pop.zappingtv.com/mega/auto.smil/token=ZXEltDcyOCQLALQzMCaxQ5a9F1M~expire=1796997626~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="6",Mix Noticias
+https://movistar-pop.zappingtv.com/zpmixnewscl/auto.smil/token=kSF5X4C9KWRswMJvcLeV-E3O5ww~expire=1796997628~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="7",24 Horas
+https://movistar-pop.zappingtv.com/24h/auto.smil/token=ksGrw1FoIib6a23p82X_YRU3F9M~expire=1796997629~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="8",CNN Chile
+https://movistar-pop.zappingtv.com/cnnchile/auto.smil/token=FjRU9F-ZfmVNXO4RD5Q04M7ERGo~expire=1796997631~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="9",Meganoticias
+https://movistar-pop.zappingtv.com/meganoticias/auto.smil/token=RVGGyX1EJgoQRkcg7uHqOJFT6u8~expire=1796997632~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="10",Bio Bio TV
+https://movistar-pop.zappingtv.com/biobiotv/auto.smil/token=1uFvZvrcSJg4xjZMsO4A4sEw_V0~expire=1796997634~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="11",CHV Noticias
+https://movistar-pop.zappingtv.com/chvnoticias/auto.smil/token=REZyvJ9_w8xE0tNnDA5B0NE_nOo~expire=1796997635~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="12",MegaTiempo
+https://movistar-pop.zappingtv.com/megatiempo/auto.smil/token=hudu_WBoAUqi0yDwyIGmXoLrCXg~expire=1796997637~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="13",T13
+https://movistar-pop.zappingtv.com/t13/auto.smil/token=sIJnd4yqiOfC5IqaKxFUNdJ_utw~expire=1796997638~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="14",Zapping NOW
+https://movistar-pop.zappingtv.com/zpnowcl/auto.smil/token=sxCnTSGDhOzz2V5Sbivj5F2HEJk~expire=1796997640~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="15",Neverland
+https://movistar-pop.zappingtv.com/neverlandsr/auto.smil/token=WGB9G0TLvqAVDjZMJSDg4WTnXhw~expire=1796997641~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="16",Zapping Channel
+https://movistar-pop.zappingtv.com/zc2/auto.smil/token=XIQ9CeiuwU9zb_kAJFFXUPEfngk~expire=1796997642~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="17",Zapping Mix
+https://movistar-pop.zappingtv.com/zc1/auto.smil/token=kErxft1Mws2RN2i6RM5WlNJ6K80~expire=1796997644~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="18",TV +
+https://movistar-pop.zappingtv.com/tvm/auto.smil/token=924FRdJEAK-8309XY4r1q_UjpL0~expire=1796997645~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="19",TVN
+https://movistar-pop.zappingtv.com/tvno/auto.smil/token=q7Gjms9v1HWMNHVNeLZx00pWB30~expire=1796997647~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="20",Mega
+https://movistar-pop.zappingtv.com/mega/auto.smil/token=oe2GMbE9y5xw3UmH-yaE-RDS9rU~expire=1796997648~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="21",Chilevisión
+https://movistar-pop.zappingtv.com/chvsr/sport.smil/token=IgJvWTYDaYt_rpKjt4vw47v7fQo~expire=1796997650~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="22",Canal 13
+https://movistar-pop.zappingtv.com/13/auto.smil/token=M9WZfF-KZ_sYhF6QUcWE4h0fgAU~expire=1796997651~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="23",13C
+https://movistar-pop.zappingtv.com/13c/auto.smil/token=8BWVKPUwcxY4nWO1jVwJf-ycf4U~expire=1796997653~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="24",13REC
+https://movistar-pop.zappingtv.com/rectv/auto.smil/token=Sek_f2etfCLefzwg_GLST80zRRE~expire=1796997654~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="25",TVN3
+https://movistar-pop.zappingtv.com/tvn3/auto.smil/token=piLccVw4DrFRGgbJFdiEh3m8VCs~expire=1796997656~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="26",Mega Ficción
+https://movistar-pop.zappingtv.com/megaficcion/auto.smil/token=nD6sGqgvHc_wYjOCxpaRIIY6LcA~expire=1796997657~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="27",Mega 2
+https://movistar-pop.zappingtv.com/mega2/auto.smil/token=540UkrnhwBx6aw_I4_3Hsp9MJs0~expire=1796997659~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="28",La Red
+https://movistar-pop.zappingtv.com/lared/auto.smil/token=mlETS3wGEyp9tgy_m8pz-THDcFA~expire=1796997660~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="32",CHV Contigo
+https://movistar-pop.zappingtv.com/chvcontigocl/auto.smil/token=U5kH4uQ_xyJ8xs3gt1b6Z0lQ3CU~expire=1796997661~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="33",CHV de Culto
+https://movistar-pop.zappingtv.com/chvdecultocl/auto.smil/token=kPqrXnfL2qQPv79z2oC7vrSaLdo~expire=1796997663~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="35",TNT Sports
+https://movistar-pop.zappingtv.com/tntsports3/sport.smil/token=uILYXg4TkitC9UUKpjYbbMQ5TNA~expire=1796997664~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="36",TNT Sports Premium
+https://movistar-pop.zappingtv.com/tntsportshd/sport.smil/token=T1n_DVtDo2hOYanhklf1Gmmg7xs~expire=1796997666~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="43",ESPN 3
+https://movistar-pop.zappingtv.com/espn3/sport.smil/token=j0yh-uVyqkjktNKfsk1jIksc8lU~expire=1796997667~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="46",ESPN 6
+https://movistar-pop.zappingtv.com/espn6cl/sport.smil/token=vlP8r_2kD3w62cx7NNOpeTBLJNI~expire=1796961699~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="47",ESPN 7
+https://movistar-pop.zappingtv.com/espn7cl/sport.smil/token=lGN2Rw3OMOloaanwQW3Ws-GWi2M~expire=1796961700~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="48",ESPN Premium
+https://movistar-pop.zappingtv.com/espnpremiumcl/sport.smil/token=R1KY8ShtfA2s0MYHCc0hSUj3f44~expire=1796961702~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="49",TyC Sports
+https://movistar-pop.zappingtv.com/tycsports/sport.smil/token=O8svup8JpnASdYaVpDeM1jkzvGc~expire=1796997673~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="52",Fanatiz1
+https://movistar-pop.zappingtv.com/fanatizcl/sport.smil/token=wrBLrXBvPVGcMQJQgE7D2Ylt6hQ~expire=1796997675~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="53",Teletrak
+https://movistar-pop.zappingtv.com/teletrak/auto.smil/token=g-uzZ9d3zkVO_0TTZenWfIfcJPg~expire=1796997676~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="80",Cuenta Cuentos
+https://movistar-pop.zappingtv.com/zm-cuentacuentos/auto.smil/token=QJFd8HVu1hZ4LbDoZRJb9skfiKU~expire=1796997678~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="84",NTV
+https://movistar-pop.zappingtv.com/ntv/auto.smil/token=brnH-Mx6oDkhpOLldQd0sxlxY1Y~expire=1796997679~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="90",ETC
+https://movistar-pop.zappingtv.com/etctv/auto.smil/token=eCA-D5zGWAE6vXRHJIQZKTfUcFw~expire=1796997681~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="91",Senpai TV
+https://movistar-pop.zappingtv.com/senpaitv/auto.smil/token=JMxn4Z_D7YVuj5VEu6xXeLsOgOY~expire=1796997682~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="100",HBO 2
+https://movistar-pop.zappingtv.com/hbo2/auto.smil/token=azZHJfEGxOJww_apJnT8dwRW_xk~expire=1796961713~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="144",Playboy
+https://movistar-pop.zappingtv.com/playboy/auto.smil/token=ffV_CClBp07fQl_HcCZFrGaXa34~expire=1796961715~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="145",HBO
+https://movistar-pop.zappingtv.com/hbo/auto.smil/token=6q2vRb9prEm8x0hGFtHx2jjF_0Q~expire=1796961716~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="146",HBO 2
+https://movistar-pop.zappingtv.com/hbo2/auto.smil/token=xyrb-kEna-DJr_UzwShKePN9ZL8~expire=1796961718~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="147",HBO Family
+https://movistar-pop.zappingtv.com/hbofamily/auto.smil/token=Uw0HmiJGIe5qPqOoEOF2e2NeRf4~expire=1796961719~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="148",HBO Plus
+https://movistar-pop.zappingtv.com/hboplus/auto.smil/token=1eS-1UYR1qFfLPAWQk6wu9cQOh4~expire=1796961721~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="149",HBO Xtreme
+https://movistar-pop.zappingtv.com/hboxtreme/auto.smil/token=gUDGi3Zz0NgI4gclHme2riapez8~expire=1796961722~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="150",HBO Signature
+https://movistar-pop.zappingtv.com/hbosignature/auto.smil/token=0F3tHq6pN76gcoPrxWIroXpayOE~expire=1796961724~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="151",HBO Pop
+https://movistar-pop.zappingtv.com/hbopop/auto.smil/token=mLv6dN6g9HTRx8OYwCwndbMaMSA~expire=1796961725~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="152",HBO Mundi
+https://movistar-pop.zappingtv.com/hbomundi/auto.smil/token=L3yKhLp9DSfPzp8OIEsnXHVUmoc~expire=1796961727~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="159",Daystar
+https://movistar-pop.zappingtv.com/daystar/auto.smil/token=jF0YXbSPPjtaQwNAASty8GYu_1M~expire=1796997698~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="160",Cámara de Diputados TV
+https://movistar-pop.zappingtv.com/diputados/auto.smil/token=iIy9EKt7_RnITs8mf2SEM2E-zsU~expire=1796997700~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="161",TV Senado
+https://movistar-pop.zappingtv.com/senado/auto.smil/token=MzhXCPA7L_PpkDKB5Aa8ZvL8wq8~expire=1796997701~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="162",Tevex
+https://movistar-pop.zappingtv.com/tevex/auto.smil/token=eJasUrkw1Y6UHnyRXmXQQYEmL_w~expire=1796997703~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="163",UChileTV
+https://movistar-pop.zappingtv.com/uchiletvcl/auto.smil/token=PAqYf_QlFapTQbOFILKZylQpu1A~expire=1796997704~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="164",TVMas2
+https://movistar-pop.zappingtv.com/tvmas2/auto.smil/token=L9xf5WoaH0Ek2YX-u0PupAyoTA8~expire=1796997705~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="165",Mi Radio TV
+https://movistar-pop.zappingtv.com/miradiotv/auto.smil/token=Y3hCgtzE4bwhmNnP1Rw4lfgivAo~expire=1796997707~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="166",Agricultura TV
+https://movistar-pop.zappingtv.com/agriculturatv/auto.smil/token=fp3AHTyFVSiFlUoymeCUZPP7nSk~expire=1796997708~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="167",Antofagasta TV
+https://movistar-pop.zappingtv.com/antofagastatv/auto.smil/token=rm_rEGc4wG4JS_G7LPRDYHs6iuk~expire=1796997710~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="168",Marga Marga TV
+https://movistar-pop.zappingtv.com/margamargatv/auto.smil/token=E_VkXGDIHmWoCjU7o4W6e8y1ip8~expire=1796997711~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="169",UCV
+https://movistar-pop.zappingtv.com/ucv3o/auto.smil/token=Pkk6YbR7iYAxtZX4r30Tgof7jWA~expire=1796997713~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="170",VTV Quillota
+https://movistar-pop.zappingtv.com/vtvquillota/auto.smil/token=40rMAt5T5TRg0yimKg6iC-HjD8Q~expire=1796997714~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="171",Visión Plus TV
+https://movistar-pop.zappingtv.com/visionplus/auto.smil/token=BekYxnVU2GvPAi1PddQFqBun8KA~expire=1796997716~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="172",UESTV
+https://movistar-pop.zappingtv.com/uestvcl/auto.smil/token=4QTP4KXC86P0V-6R8KhmXr2u54M~expire=1796997717~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="173",TV USACH
+https://movistar-pop.zappingtv.com/stgotv/auto.smil/token=2rgVDykOUi8VGRhP0YETCfgL6E8~expire=1796997719~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="174",El Centro TV
+https://movistar-pop.zappingtv.com/centrotv/auto.smil/token=Q0D5VhZDHy_RtkrpsD9Mvdgpx80~expire=1796997720~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="175",TVR
+https://movistar-pop.zappingtv.com/tvr/auto.smil/token=bCIJ0rzBzoL0Wl32lWr02ycG9DQ~expire=1796997722~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="176",ISB
+https://movistar-pop.zappingtv.com/isb/auto.smil/token=Jckj4ZfksYcRZeHYhRDwxwbkwk8~expire=1796997723~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="177",Puranoticia
+https://movistar-pop.zappingtv.com/puranoticiacl/auto.smil/token=B8h-Ua3Ivp0w8z1lLkt13p6QKjw~expire=1796997724~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="178",Canal 2 San Antonio
+https://movistar-pop.zappingtv.com/c2sanantonio/auto.smil/token=Dl-70GoDYndyknysjO2xdqs7nDs~expire=1796997726~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="179",Canal 9 Bío-Bío
+https://unlimited1-cl-isp.dps.live/c9/c9.smil/c9/livestream0/chunks.m3u8?nimblesessionid=750961591
+#EXTINF:-1 tvg-chno="180",TVU
+https://movistar-pop.zappingtv.com/tvu/auto.smil/token=tlr78oMS5qZjOiqYCYdjoG36jl0~expire=1796997729~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="182",TeleAngol
+https://movistar-pop.zappingtv.com/teleangol/auto.smil/token=pxNb5k1FMtDvVGQ6vF_TL85ADus~expire=1796997730~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="183",Canal 2 Quellón
+https://movistar-pop.zappingtv.com/c2quellon/auto.smil/token=lWLiRZI4ptRngX_-8y42pBRDuJ0~expire=1796997732~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="184",15.1
+https://movistar-pop.zappingtv.com/canal15cl/auto.smil/token=k5D0AFFSv02mPmzXzN-Zu-x9AKw~expire=1796997733~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="185",ITV
+https://movistar-pop.zappingtv.com/itv/auto.smil/token=-QjMgDimZeuTdhmgYtYgs2z0Ov8~expire=1796997735~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="186",Patagonia Radio Televisión
+https://movistar-pop.zappingtv.com/patagoniartv/auto.smil/token=h6VK870GWLzwME12sbS4r8v3WUk~expire=1796997736~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="192",AE Radio
+https://movistar-pop.zappingtv.com/aeradiocl/auto.smil/token=q3EaHAfRFLZxw-EGaYc_wBeC9OA~expire=1796997738~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="193",La Nuestra, radio streaming
+https://movistar-pop.zappingtv.com/lanuestracl/auto.smil/token=rVnYNs53LiGIJHrHxxn_G4RvnWI~expire=1796997739~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="194",La Metro FM
+https://movistar-pop.zappingtv.com/lametro/auto.smil/token=R2153U6NrLW9EYreLt6qlAIE_o4~expire=1796997741~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="195",Carolina TV
+https://movistar-pop.zappingtv.com/carolinatv/auto.smil/token=U_AJBRDXPpME2loEgQ2oj5K_z7o~expire=1796997742~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="196",Radio Romantica
+https://movistar-pop.zappingtv.com/romantica/auto.smil/token=ksHeaMsf7m2sF4_3KaLiizKiqHU~expire=1796997744~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="197",Radio Infinita
+https://movistar-pop.zappingtv.com/infinitatv/auto.smil/token=vPZdl6kw5HfeibZkV6JhCLSupLQ~expire=1796997745~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="198",Radio Hoy
+https://movistar-pop.zappingtv.com/radiohoy/auto.smil/token=ZMGvIbEwdc2Ek1-XHNaMcbB8Irg~expire=1796997747~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="200",Zapping Music Retro
+https://movistar-pop.zappingtv.com/zm-retro/auto.smil/token=AXCfc0zE9OdIii42n1K9ZMOyFB8~expire=1796997748~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="201",Zapping Music LOF-AI
+https://movistar-pop.zappingtv.com/zm-lofi/auto.smil/token=hI6BS0XYJI9mvVyR7Kh8Q2f-n2Y~expire=1796997749~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="202",Zapping Music Soft Pop
+https://movistar-pop.zappingtv.com/zm-softpop/auto.smil/token=GJmadnGm65liUNet6tYvkSmUIEs~expire=1796997751~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="203",Zapping Music Classics
+https://movistar-pop.zappingtv.com/zm-classics/auto.smil/token=zgNLlMgaPTOX01ODZVZUq9_iNt0~expire=1796997752~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="204",Zapping Music Fiesta Latina
+https://movistar-pop.zappingtv.com/zm-fiestalatina/auto.smil/token=7JpPO0WBSKrNE8j6_4-7CHhmiTc~expire=1796997754~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="205",Zapping Chill Pet
+https://movistar-pop.zappingtv.com/zm-chillpets/auto.smil/token=sKl8737fJDj94SjdxXVLZVlQ_2k~expire=1796997755~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="207",Zapping Music Rock
+https://movistar-pop.zappingtv.com/zm-rock/auto.smil/token=I70Lz6doc9O52v4OmaYDezpxb60~expire=1796997757~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="208",Zapping Music Hits
+https://movistar-pop.zappingtv.com/zm-hits/auto.smil/token=6OCGJoxaDYzi4CUrHmR_DqdHECw~expire=1796997758~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="209",Zapping Music Chile
+https://movistar-pop.zappingtv.com/zm-chile/auto.smil/token=5vj0d0LEhiLO9a-UPXQXV65-Zos~expire=1796997760~ip=200.28.81.55/chunklist_live3_b941600_sles.m3u8
+#EXTINF:-1 tvg-chno="220",Porcel TV
+https://movistar-pop.zappingtv.com/porceltvcl/auto.smil/token=Bvnw452Ga68ih3ooxO62ghJp8o0~expire=1796997761~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="221",Hobbika
+https://movistar-pop.zappingtv.com/hobikkacl/auto.smil/token=jInqDyE64Wm57E44jrnyj0IknxA~expire=1796997763~ip=200.28.81.55/chunklist_live3_sles.m3u8
+#EXTINF:-1 tvg-chno="222",Turno TV
+https://movistar-pop.zappingtv.com/turnotvcl/auto.smil/token=O1D0fiXhBKyytNAIp3gQ0guVwrM~expire=1796997764~ip=200.28.81.55/chunklist_live3_sles.m3u8
