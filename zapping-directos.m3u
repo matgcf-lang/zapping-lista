@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="20",Mega
+https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="180",TVU
+https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="182",TeleAngol
+https://unlimited1-cl-isp.dps.live/teleangol/teleangol.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="185",ITV
+https://unlimited1-cl-isp.dps.live/itv/itv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="176",ISB
+https://unlimited1-cl-isp.dps.live/isb/isb.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="170",VTV Quillota
+https://unlimited1-cl-isp.dps.live/vtvquillota/vtvquillota.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="163",UChileTV
+https://unlimited1-cl-isp.dps.live/uchiletv/uchiletv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="162",Tevex
+https://v1.tustreaming.cl/tevex/index.m3u8
+#EXTINF:-1 tvg-chno="165",Mi Radio TV
+https://v1.tustreaming.cl/miradiotv/index.m3u8
+#EXTINF:-1 tvg-chno="168",Marga Marga TV
+https://v1.tustreaming.cl/margamargatv/index.m3u8
+#EXTINF:-1 tvg-chno="179",Canal 9 Bio-Bio
+https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8
