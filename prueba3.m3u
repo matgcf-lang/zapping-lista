@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1,Mega
+https://ringeling.zappingtv.com/v1/mega/auto.smil/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOjQ4MzM2NCwidXVpZCI6IlF1YTJjejdlU2FxNmFFTllBaVFvTFEifQ.txJ_h0641RyqLj5mGdri3umrXsOZunOFgEA6PSBWdG8
+#EXTINF:-1,TVN
+https://ringeling.zappingtv.com/v1/tvno/auto.smil/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOjQ4MzM2NCwidXVpZCI6IlF1YTJjejdlU2FxNmFFTllBaVFvTFEifQ.txJ_h0641RyqLj5mGdri3umrXsOZunOFgEA6PSBWdG8
+#EXTINF:-1,TNT Sports
+https://ringeling.zappingtv.com/v1/tntsports3/sport.smil/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOjQ4MzM2NCwidXVpZCI6IlF1YTJjejdlU2FxNmFFTllBaVFvTFEifQ.txJ_h0641RyqLj5mGdri3umrXsOZunOFgEA6PSBWdG8
